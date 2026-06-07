@@ -1,0 +1,6 @@
+{
+  "name": "The Grand Palms Hotel",
+  "description": "A premium ultra-luxury hotel located in Lekki, Lagos, Nigeria, offering sophisticated guests 5-star hospitality, elegant rooms and suites, award-winning fine dining, and premier event hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

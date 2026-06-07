@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Plus+Jakarta+Sans:wght@200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette matching exact Artistic Flair specifications */
+  --color-navy-50: #eef2fa;
+  --color-navy-100: #dbe2f3;
+  --color-navy-200: #b9c7e6;
+  --color-navy-300: #8ba2d3;
+  --color-navy-400: #587cbd;
+  --color-navy-500: #395da1;
+  --color-navy-600: #294781;
+  --color-navy-700: #1d325e;
+  --color-navy-800: #142142;
+  --color-navy-900: #0f1832;
+  --color-navy-950: #0A1128; /* Exact deep dark navy from Artistic Flair */
+
+  --color-gold-50: #faf8f2;
+  --color-gold-100: #f5f1e1;
+  --color-gold-200: #e7dec0;
+  --color-gold-300: #d0c098;
+  --color-gold-400: #C5A059; /* Exact ochre metallic gold from Artistic Flair */
+  --color-gold-500: #C5A059; /* Exact ochre metallic gold from Artistic Flair */
+  --color-gold-600: #aa813e;
+  --color-gold-700: #88622c;
+  --color-gold-800: #6d4d23;
+  --color-gold-900: #5a3f1d;
+  --color-gold-950: #33210d;
+
+  --color-beige-50: #FAF9F6;  /* Exact soft antique background from Artistic Flair */
+  --color-beige-100: #FAF9F6; /* Fallback same soft white */
+  --color-beige-200: #E5D3B3; /* Exact silky champagne gold border from Artistic Flair */
+  --color-beige-300: #d5c3a3;
+  --color-beige-400: #bba989;
+  --color-beige-500: #9e8c6e;
+  --color-beige-600: #817054;
+  --color-beige-700: #675941;
+  --color-beige-800: #534834;
+  --color-beige-900: #453c2b;
+}
+
+@layer base {
+  body {
+    @apply bg-beige-50 text-navy-900 font-sans tracking-wide antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-light text-navy-900;
+  }
+}
+
+/* Custom transitions and styling utilities */
+.glass-panel {
+  background: rgba(10, 17, 26, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(223, 194, 130, 0.2);
+}
+
+.glass-card {
+  background: rgba(251, 250, 248, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(223, 194, 130, 0.15);
+}
+
+.gold-glow {
+  text-shadow: 0 0 12px rgba(223, 194, 130, 0.3);
+}
+
+/* Hide scrollbar defaults for custom sliders if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
